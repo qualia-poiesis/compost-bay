@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 71936,
-    "path": "\\\\?\\C:\\github\\poiesis\\compost-bay\\dist\\compost-bay.10d",
+    "path": "\\/?/<workspace>/poiesis/compost-bay/dist/compost-bay.10d",
     "sha256": "877fc9783d391bf4f733c100f2f7f504b4c453d1e8afa0cb8565b46d978bea20"
   },
   "textures": {
