@@ -19,7 +19,7 @@
       0.5249999761581421,
       0.0
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 24,
     "lighting": {
@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 6.546367645263672,
     "screen_space_ao_available": true,
@@ -52,24 +52,29 @@
     "shadows_available": true,
     "tangents": "authored",
     "texture_coordinates": "authored-UV01",
-    "triangle_count": 360,
-    "vertex_count": 194,
+    "triangle_count": 3200,
+    "vertex_count": 1614,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 71936,
-    "path": "\\/?/<workspace>/poiesis/compost-bay/dist/compost-bay.10d",
-    "sha256": "877fc9783d391bf4f733c100f2f7f504b4c453d1e8afa0cb8565b46d978bea20"
+    "bytes": 485248,
+    "path": "\\\\?\\C:\\github\\poiesis\\compost-bay\\dist\\compost-bay.10d",
+    "sha256": "45b94f3c42a253ce023ebd088a3e3a82a2be85461047663554c71bfb3787caf4"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/compost-bay.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\compost-bay\\dist\\compost-bay.hmc",
+    "hmc_sha256": "e7372c1e165550b92bdf4d6e48a72c4d5c2b863ce7163168b4af255fbfbb2bca",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 249053,
+      "bytes": 697526,
       "camera_distance_applied": 6.546367645263672,
       "camera_distance_requested": 6.546367645263672,
       "camera_pitch": 0.2800000011920929,
@@ -80,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "44da91259b24108417c729713859832106b426077d02852f364350630def619c",
-      "width": 2048
+      "height": 768,
+      "sha256": "ff1a0f743a1a5b8eada12387d8ea619fc0c690b947c3906f7360ae5335ba53c1",
+      "width": 768
     },
     {
-      "bytes": 109515,
+      "bytes": 666799,
       "camera_distance_applied": 6.546367645263672,
       "camera_distance_requested": 6.546367645263672,
       "camera_pitch": 0.11999999731779099,
@@ -96,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "98494f1eb1feac2a85c1a8db93c050770884b0c3e3d08d137471da72e5014bbc",
-      "width": 2048
+      "height": 768,
+      "sha256": "d9a97d17d1fcdfeea636fc4027d0ff59b0cce11dbc01e00124c7b530942078fa",
+      "width": 768
     },
     {
-      "bytes": 197006,
+      "bytes": 682815,
       "camera_distance_applied": 6.546367645263672,
       "camera_distance_requested": 6.546367645263672,
       "camera_pitch": 0.11999999731779099,
@@ -112,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "58a47da68937c2ff84dcac16a8aeee375cac496fa7ca291f70ea46f4ce6a0346",
-      "width": 2048
+      "height": 768,
+      "sha256": "dde88feb09fd238b7821b7f3ae8c922b199bf6fbb3d486ddf4e2a78d8f508a32",
+      "width": 768
     }
   ]
 }
