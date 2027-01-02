@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 485248,
-    "path": "\\\\?\\C:\\github\\poiesis\\compost-bay\\dist\\compost-bay.10d",
+    "path": "compost-bay/dist/compost-bay.10d",
     "sha256": "45b94f3c42a253ce023ebd088a3e3a82a2be85461047663554c71bfb3787caf4"
   },
   "textures": {
     "asset_key": "outputs/compost-bay.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\compost-bay\\dist\\compost-bay.hmc",
+    "hmc_path": "compost-bay/dist/compost-bay.hmc",
     "hmc_sha256": "e7372c1e165550b92bdf4d6e48a72c4d5c2b863ce7163168b4af255fbfbb2bca",
     "requested": 0,
     "resident": 0
